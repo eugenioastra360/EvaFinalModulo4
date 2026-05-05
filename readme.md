@@ -1,4 +1,4 @@
-Evaluacion final de modulo 4 
+Evaluacion final de modulo 4: Carlos Eugenio Loncón Valenzuela (DESARROLLO DE APLICACIONES FULL STACK JAVASCRIPT TRAINEE V2.0)
 
 lo que hace la aplicación:
 Extrae datos de  https://jsonplaceholder.typicode.com/users
